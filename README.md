@@ -1,5 +1,5 @@
 # Praktikum CLI ISRWP1107
-Nama: REYSHA AHMAD FACHREZI
+Nama: Reysha Ahmad Fachrezi
 NIM: 2607037
 Kelas: B
 ## Tujuan
